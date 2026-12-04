@@ -1,0 +1,39 @@
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments & secrets
+.env
+venv/
+.venv/
+env/
+
+# Model checkpoints, weights & experiment logs
+checkpoints/
+wandb/
+runs/
+*.gguf
+*.safetensors
+*.bin
+
+# Large downloaded & generated dataset artifacts (reproducible via src/data/downloader.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/databases/*
+!data/databases/.gitkeep
+
+# Local-only portfolio / model card documents (excluded per user request)
+MODEL_CARD.md
+INTERVIEW_PREP_AND_RESUME.md
+PROJECT_SUMMARY_AND_DECISIONS.md
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

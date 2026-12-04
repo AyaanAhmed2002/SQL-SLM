@@ -1,0 +1,103 @@
+{
+  "benchmark": "Spider (xlangai/spider)",
+  "license": "CC BY-SA 4.0",
+  "cross_database_split": {
+    "train_databases": 140,
+    "dev_unseen_databases": 20,
+    "data_leakage": "0% (strict database isolation verified)"
+  },
+  "train_set_statistics": {
+    "total_examples": 6990,
+    "unique_databases": 140,
+    "difficulty_distribution": {
+      "unknown": {
+        "count": 6990,
+        "pct": 100.0
+      }
+    },
+    "clause_frequency": {
+      "JOIN": {
+        "count": 2768,
+        "pct": 39.6
+      },
+      "GROUP BY": {
+        "count": 1772,
+        "pct": 25.35
+      },
+      "HAVING": {
+        "count": 426,
+        "pct": 6.09
+      },
+      "ORDER BY": {
+        "count": 1627,
+        "pct": 23.28
+      },
+      "Subqueries": {
+        "count": 1016,
+        "pct": 14.54
+      },
+      "Aggregations (COUNT/SUM/AVG/MIN/MAX)": {
+        "count": 3264,
+        "pct": 46.7
+      }
+    }
+  },
+  "dev_set_statistics": {
+    "total_examples": 1034,
+    "unique_databases": 20,
+    "difficulty_distribution": {
+      "unknown": {
+        "count": 1034,
+        "pct": 100.0
+      }
+    },
+    "clause_frequency": {
+      "JOIN": {
+        "count": 408,
+        "pct": 39.46
+      },
+      "GROUP BY": {
+        "count": 277,
+        "pct": 26.79
+      },
+      "HAVING": {
+        "count": 79,
+        "pct": 7.64
+      },
+      "ORDER BY": {
+        "count": 237,
+        "pct": 22.92
+      },
+      "Subqueries": {
+        "count": 159,
+        "pct": 15.38
+      },
+      "Aggregations (COUNT/SUM/AVG/MIN/MAX)": {
+        "count": 551,
+        "pct": 53.29
+      }
+    }
+  },
+  "cleaning_reports": {
+    "dev": {
+      "total_parsed": 1034,
+      "valid_retained": 1034,
+      "duplicates_dropped": 0,
+      "failing_gold_dropped": 0,
+      "missing_db_dropped": 0,
+      "drop_reasons": {},
+      "retention_rate": 100.0
+    },
+    "train": {
+      "total_parsed": 7000,
+      "valid_retained": 6990,
+      "duplicates_dropped": 10,
+      "failing_gold_dropped": 0,
+      "missing_db_dropped": 0,
+      "drop_reasons": {
+        "duplicate_question": 10
+      },
+      "retention_rate": 99.86
+    }
+  }
+}

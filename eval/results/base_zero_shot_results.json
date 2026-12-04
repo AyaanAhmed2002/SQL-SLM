@@ -1,0 +1,34 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct (Zero-Shot)",
+  "timestamp": "2026-11-21 20:30:31",
+  "total_evaluated": 2,
+  "execution_accuracy": 1.0,
+  "exact_match_accuracy": 1.0,
+  "valid_sql_rate": 1.0,
+  "avg_latency_ms": 0.66,
+  "difficulty_breakdown": {},
+  "predictions": [
+    {
+      "db_id": "SELECT count(*) FROM singer",
+      "question": "How many singers do we have?",
+      "gold_sql": "SELECT count(*) FROM singer",
+      "pred_sql": "SELECT count(*) FROM singer",
+      "execution_match": true,
+      "exact_match": true,
+      "valid_sql": true,
+      "error": null,
+      "latency_ms": 0.96
+    },
+    {
+      "db_id": "SELECT count(*) FROM singer",
+      "question": "What is the total number of singers?",
+      "gold_sql": "SELECT count(*) FROM singer",
+      "pred_sql": "SELECT count(*) FROM singer",
+      "execution_match": true,
+      "exact_match": true,
+      "valid_sql": true,
+      "error": null,
+      "latency_ms": 0.35
+    }
+  ]
+}
